@@ -82,7 +82,7 @@ This guide will walk students through setting up a web development environment u
 
 ---
 
-## Clone an Existing Repository
+# Clone an Existing Repository
 
 If existing GitHub repository is present, you can clone it down to your development computer. Follow the following steps.
 
@@ -102,7 +102,7 @@ If existing GitHub repository is present, you can clone it down to your developm
 
 ---
 
-## Logging Out of GitHub on Shared Computers
+# Logging Out of GitHub on Shared Computers
 
 1. Open the terminal and run:
    ```bash
