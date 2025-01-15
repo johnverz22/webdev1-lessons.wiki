@@ -14,6 +14,8 @@ This guide will walk students through setting up a web development environment u
 
 ## Step 1: Install and Configure Git
 
+![git_github](https://github.com/user-attachments/assets/4b8f0564-fe48-42a6-99bf-b697184630e2)
+
 1. **Verify Git Installation**:
    Open a terminal and run:
    ```bash
@@ -87,7 +89,7 @@ This guide will walk students through setting up a web development environment u
    ```
    - This will fetch latest update from remote repository to local working directory.
 
-[git_workflow.pdf](https://github.com/user-attachments/files/18430959/git_workflow.pdf)
+![git_workflow](https://github.com/user-attachments/assets/ba5811c7-e988-4f8e-a84f-084b0142f2fb)
 
 ---
 
