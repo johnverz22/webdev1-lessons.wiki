@@ -80,6 +80,15 @@ This guide will walk students through setting up a web development environment u
    ```
    - If prompted, GitHub will open a browser window for you to log in and authorize.
 
+4. **Pull updates from GitHub**:
+   Log in and pull(download) updates:
+   ```bash
+   git pull -u origin main
+   ```
+   - This will fetch latest update from remote repository to local working directory.
+
+[git_workflow.pdf](https://github.com/user-attachments/files/18430959/git_workflow.pdf)
+
 ---
 
 # Clone an Existing Repository
