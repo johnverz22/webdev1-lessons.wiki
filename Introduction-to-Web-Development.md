@@ -11,9 +11,7 @@ Web development is the process of creating and maintaining websites and web appl
 - **Back-End Development**: This includes server-side logic, databases, and application integration. Languages commonly used are Python, Ruby, PHP, and Java.
 
 - **Full-Stack Development**: A combination of both front-end and back-end development skills.
-
-### Illustration Idea
-Create a diagram that shows the relationship between front-end and back-end development. Use icons to represent HTML, CSS, JavaScript for front-end and server, database for back-end.
+![Web Development Stack](https://s3-ap-south-1.amazonaws.com/trt-blog-ghost/2024/05/What-is-a-Web-Development--Stack_.png)
 
 ---
 
