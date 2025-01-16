@@ -1,5 +1,3 @@
-# Git Workflow Guide
-
 ## 1. Initialize Local Repository
 ```bash
 git init
