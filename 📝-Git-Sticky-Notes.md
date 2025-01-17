@@ -49,7 +49,7 @@
 - **Meaningful Messages:** Always describe what was changed or fixed.  
 - **Pull Before Push:** Stay updated with remote changes.  
    ```bash
-   git pull --rebase origin <branch-name>
+   git pull --rebase origin main
    ```  
 
 Keep this handy for smooth Git workflows! 🚀
