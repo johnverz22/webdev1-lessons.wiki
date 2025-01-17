@@ -13,7 +13,11 @@
    git config user.name "Your Name"
    git config user.email "your.email@example.com"
    ```
-
+4. **(Optional) Logout of GitHub on shared computers**  
+   _(If another account is currently logged in, run the following to logout)_  
+   ```bash
+   git credential-cache exit
+   ```
 ---
 
 # **During Development**
