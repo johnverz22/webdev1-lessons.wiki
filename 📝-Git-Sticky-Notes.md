@@ -1,8 +1,4 @@
-### 📝 Git Sticky Notes
-
----
-
-#### **Repository Setup**
+# **Repository Setup**
 1. **Initialize Git Repository**  
    ```bash
    git init
@@ -20,7 +16,7 @@
 
 ---
 
-#### **During Development**
+# **During Development**
 1. **Check Status**  
    _(See current changes)_  
    ```bash
@@ -48,7 +44,7 @@
 
 ---
 
-### **Tips**  
+# **Tips**  
 - **Commit Often:** Small commits make it easier to track changes.
 - **Meaningful Messages:** Always describe what was changed or fixed.  
 - **Pull Before Push:** Stay updated with remote changes.  
@@ -58,6 +54,6 @@
 
 Keep this handy for smooth Git workflows! 🚀
 
-### Avoid **``Commit`` - ``Push`` - ``Add``** or else:
+# Avoid **``Commit`` - ``Push`` - ``Add``** or else:
 
 ![Git Meme](https://preview.redd.it/whenyoupushwithoutadd-v0-g5unybrt1drd1.png?auto=webp&s=27a6918230fa84294287eb7c0754f8b3a62c226b)
