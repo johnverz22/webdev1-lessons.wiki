@@ -2,6 +2,12 @@
 
 Web development is the process of creating and maintaining websites and web applications. It encompasses a variety of tasks, including web design, web programming, and database management. The primary goal is to build functional, user-friendly sites that meet the needs of users and businesses alike.
 
+### Websites vs. Web Applications
+- **Websites** serve to inform, and **web apps** serve to help. 
+- The content on a website can be viewed, read, or listened to, but the user cannot manipulate it. 
+- Conversely, content on web applications is not only viewable but contains interactive elements. 
+- Web applications allow users to manipulate data
+
 ### Key Components of Web Development
 - **Front-End Development**: This involves the visual aspects of a website that users interact with directly. Key technologies include:
   - **HTML (HyperText Markup Language)**: The backbone of web pages, defining structure and content.
