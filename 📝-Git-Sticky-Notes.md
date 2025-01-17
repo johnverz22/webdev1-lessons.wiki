@@ -24,19 +24,19 @@
    ```
 
 2. **Stage Changes**  
-   _(Add all modified files)_  
+   _(Prepare to save all changes)_  
    ```bash
    git add .
    ```
 
 3. **Commit Changes**  
-   _(Save a snapshot with a message)_  
+   _(Save prepared changes locally, providing a message or description)_  
    ```bash
    git commit -m "Your meaningful message"
    ```
 
 4. **Push to GitHub**  
-   _(Send commits to remote)_  
+   _(Send commits to remote repo to update it)_  
    ```bash
    git push origin <branch-name>
    ```
