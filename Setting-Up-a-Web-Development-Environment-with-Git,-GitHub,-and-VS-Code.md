@@ -81,6 +81,8 @@ This guide will walk students through setting up a web development environment u
    git push -u origin main
    ```
    - If prompted, GitHub will open a browser window for you to log in and authorize.
+   - If you get error like permission denied, make sure to [logout of other accounts and login your account](#logging-out-of-gitHub-on-shared-computers).
+
 
 4. **Pull updates from GitHub**:
    Log in and pull(download) updates:
@@ -114,21 +116,23 @@ If existing GitHub repository is present, you can clone it down to your developm
 ---
 
 # Logging Out of GitHub on Shared Computers
-
+## On Windows
 1. Open the terminal and run:
+   ```bash
+   git credential-manager github list
+   ```
+   This lists all the currently logged accounts.
+
+2. To logout individual listed account run:
+   ```bash
+   git credential-manager github logout <username>
+   ```
+
+## On macOS/Linux:
+   Clear saved credentials from the Git credential store:
    ```bash
    git credential-cache exit
    ```
-   This clears any stored credentials from the session.
-
-2. For extra security, remove any saved GitHub credentials:
-   - On Windows:
-     Open **Credential Manager**, find your GitHub credentials, and delete them.
-   - On macOS/Linux:
-     Clear saved credentials from the Git credential store:
-     ```bash
-     git credential-cache exit
-     ```
 ---
 
 # Install and Use VS Code Extensions
