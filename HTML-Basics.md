@@ -151,14 +151,18 @@ Tables organize data in rows and columns.
 #### Example:
 ```html
 <table border="1">
-  <tr>
-    <th>Name</th>
-    <th>Age</th>
-  </tr>
-  <tr>
-    <td>John</td>
-    <td>25</td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>John</td>
+      <td>25</td>
+    </tr>
+  </tbody>
 </table>
 ```
 
@@ -181,10 +185,10 @@ Forms collect user input.
 
 #### Example:
 ```html
-<form action="/submit" method="post">
+<form>
   <label for="name">Name:</label>
-  <input type="text" id="name" name="name">
-  <button type="submit">Submit</button>
+  <input type="text" id="name">
+  <button>Submit</button>
 </form>
 ```
 
