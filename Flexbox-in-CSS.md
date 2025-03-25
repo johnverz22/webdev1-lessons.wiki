@@ -11,6 +11,48 @@
 <hr>
 <h2><strong>How Flexbox Works</strong></h2>
 <p>Flexbox works with a <strong>parent container (flex container)</strong> and <strong>child items (flex items)</strong>.</p>
+
+<h2>Basic Flexbox Properties</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Property</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>display: flex;</code></td>
+      <td>Enables flexbox on an element</td>
+    </tr>
+    <tr>
+      <td><code>flex-direction</code></td>
+      <td>Defines the main axis (<code>row</code>, <code>column</code>, <code>row-reverse</code>, <code>column-reverse</code>)</td>
+    </tr>
+    <tr>
+      <td><code>justify-content</code></td>
+      <td>Aligns items along the main axis (<code>flex-start</code>, <code>center</code>, <code>space-between</code>, etc.)</td>
+    </tr>
+    <tr>
+      <td><code>align-items</code></td>
+      <td>Aligns items along the cross-axis (<code>flex-start</code>, <code>center</code>, <code>stretch</code>, etc.)</td>
+    </tr>
+    <tr>
+      <td><code>flex-wrap</code></td>
+      <td>Allows items to wrap (<code>nowrap</code>, <code>wrap</code>, <code>wrap-reverse</code>)</td>
+    </tr>
+    <tr>
+      <td><code>align-content</code></td>
+      <td>Aligns wrapped flex lines (<code>flex-start</code>, <code>center</code>, <code>space-between</code>, etc.)</td>
+    </tr>
+    <tr>
+      <td><code>gap</code></td>
+      <td>Adds space between flex items</td>
+    </tr>
+  </tbody>
+</table>
+
+
 <h3><strong>Step 1: Create a Flex Container</strong></h3>
 <p>To use Flexbox, set <code inline="">display: flex;</code> on the parent element.</p>
 <pre><code class="language-css">.flex-container {
