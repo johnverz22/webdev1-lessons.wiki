@@ -1,8 +1,11 @@
 ## MIDTERMS
+## MIDTERMS
 1. [[CSS Selectors and Specificity: Targeting HTML Elements]]
-2. [[Information Architecture and Principles for Organizing Page Elements]]
-3. [Introduction to Layout in CSS](https://github.com/johnverz22/webdev1-lessons/wiki/Introduction-to-Layout-in-CSS)
-4. [Flexbox in CSS](https://github.com/johnverz22/webdev1-lessons/wiki/Flexbox-in-CSS)
+2. [Introduction to Layout in CSS](https://github.com/johnverz22/webdev1-lessons/wiki/Introduction-to-Layout-in-CSS)
+3. [Flexbox in CSS](https://github.com/johnverz22/webdev1-lessons/wiki/Flexbox-in-CSS)
+4. [Grid Layout in CSS](https://github.com/johnverz22/webdev1-lessons/wiki/Grid-Layout-in-CSS)
+5. [CSS Variables](https://github.com/johnverz22/webdev1-lessons/wiki/CSS-Variables)
+6. [CSS Functions](https://github.com/johnverz22/webdev1-lessons/wiki/CSS-Functions)
 
 ---
 
