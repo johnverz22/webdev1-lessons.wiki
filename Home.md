@@ -1,5 +1,12 @@
 # Web Development 1
 
+## FINALS
+1. [CSS Units Guide](https://github.com/johnverz22/webdev1-lessons/wiki/CSS-Units-Guide)
+2. [Javascript: Introduction](https://github.com/johnverz22/webdev1-lessons/wiki/Javascript:-Introduction)
+3. [JavaScript Beginner Cheat Sheet](https://github.com/johnverz22/webdev1-lessons/wiki/JavaScript-Beginner-Cheat-Sheet)
+4. [CSS Responsive Design](https://github.com/johnverz22/webdev1-lessons/wiki/CSS-Responsive-Design)
+
+
 ## MIDTERMS
 1. [[CSS Selectors and Specificity: Targeting HTML Elements]]
 2. [Introduction to Layout in CSS](https://github.com/johnverz22/webdev1-lessons/wiki/Introduction-to-Layout-in-CSS)
